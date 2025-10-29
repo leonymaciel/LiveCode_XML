@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|c:\\users\\leony\\desktop\\livecode\\xmlreader\\xmlreader\\controllers\\nfecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|solutionrelative:xmlreader\\controllers\\nfecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|c:\\users\\leony\\desktop\\livecode\\xmlreader\\xmlreader\\services\\nfeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|solutionrelative:xmlreader\\services\\nfeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|c:\\users\\leony\\desktop\\livecode\\xmlreader\\xmlreader\\data\\nfecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|solutionrelative:xmlreader\\data\\nfecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|c:\\users\\leony\\desktop\\livecode\\xmlreader\\xmlreader\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|solutionrelative:xmlreader\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|c:\\users\\leony\\desktop\\livecode\\xmlreader\\xmlreader\\xmls\\nfe_01.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|solutionrelative:xmlreader\\xmls\\nfe_01.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|c:\\users\\leony\\desktop\\livecode\\xmlreader\\xmlreader\\xmlreader.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|solutionrelative:xmlreader\\xmlreader.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|c:\\users\\leony\\desktop\\livecode\\xmlreader\\xmlreader\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|solutionrelative:xmlreader\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|c:\\users\\leony\\desktop\\livecode\\xmlreader\\xmlreader\\models\\nfemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94BB414E-412B-4DE5-B425-858C16FC1C6E}|XmlReader\\XmlReader.csproj|solutionrelative:xmlreader\\models\\nfemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:491452796:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:800120999:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2085318235:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2145043238:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:537331162:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "nfe_01.xml",
+              "DocumentMoniker": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\xmls\\nfe_01.xml",
+              "RelativeDocumentMoniker": "XmlReader\\xmls\\nfe_01.xml",
+              "ToolTip": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\xmls\\nfe_01.xml",
+              "RelativeToolTip": "XmlReader\\xmls\\nfe_01.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-10-29T13:48:55.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "XmlReader",
+              "DocumentMoniker": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\XmlReader.csproj",
+              "RelativeDocumentMoniker": "XmlReader\\XmlReader.csproj",
+              "ToolTip": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\XmlReader.csproj",
+              "RelativeToolTip": "XmlReader\\XmlReader.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-29T13:48:04.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NfeContext.cs",
+              "DocumentMoniker": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\Data\\NfeContext.cs",
+              "RelativeDocumentMoniker": "XmlReader\\Data\\NfeContext.cs",
+              "ToolTip": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\Data\\NfeContext.cs",
+              "RelativeToolTip": "XmlReader\\Data\\NfeContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:31:46.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NfeService.cs",
+              "DocumentMoniker": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\Services\\NfeService.cs",
+              "RelativeDocumentMoniker": "XmlReader\\Services\\NfeService.cs",
+              "ToolTip": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\Services\\NfeService.cs",
+              "RelativeToolTip": "XmlReader\\Services\\NfeService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowD0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:29:58.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NfeModel.cs",
+              "DocumentMoniker": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\Models\\NfeModel.cs",
+              "RelativeDocumentMoniker": "XmlReader\\Models\\NfeModel.cs",
+              "ToolTip": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\Models\\NfeModel.cs",
+              "RelativeToolTip": "XmlReader\\Models\\NfeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:29:11.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\appsettings.json",
+              "RelativeDocumentMoniker": "XmlReader\\appsettings.json",
+              "ToolTip": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\appsettings.json",
+              "RelativeToolTip": "XmlReader\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-29T12:26:22.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NfeController.cs",
+              "DocumentMoniker": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\Controllers\\NfeController.cs",
+              "RelativeDocumentMoniker": "XmlReader\\Controllers\\NfeController.cs",
+              "ToolTip": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\Controllers\\NfeController.cs",
+              "RelativeToolTip": "XmlReader\\Controllers\\NfeController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:23:59.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\Program.cs",
+              "RelativeDocumentMoniker": "XmlReader\\Program.cs",
+              "ToolTip": "C:\\Users\\LEONY\\Desktop\\LiveCode\\XmlReader\\XmlReader\\Program.cs",
+              "RelativeToolTip": "XmlReader\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T12:23:49.099Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

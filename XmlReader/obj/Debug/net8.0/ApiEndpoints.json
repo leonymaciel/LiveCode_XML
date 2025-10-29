@@ -1,0 +1,32 @@
+[
+  {
+    "ContainingType": "XmlReader.Controllers.NfeController",
+    "Method": "GetNotas",
+    "RelativePath": "Nfe/notas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[XmlReader.Models.NfeModel, XmlReader, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "XmlReader.Controllers.NfeController",
+    "Method": "ProcessarNotas",
+    "RelativePath": "Nfe/processarNotas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
